@@ -1,0 +1,77 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║         COMANDOS PARA SUBIR A GITHUB - COPIA Y PEGA              ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+PASO 1: Crear repositorio en GitHub
+────────────────────────────────────
+1. Ve a: https://github.com/new
+2. Nombre: ci4-boilerplate-initializer
+3. Descripción: Automated initializer for CodeIgniter 4 + Boilerplate
+4. Público o Privado (según prefieras)
+5. NO marques ninguna opción adicional
+6. Click "Create repository"
+
+
+PASO 2: Conectar y subir (Opción HTTPS)
+─────────────────────────────────────────
+cd /var/www/html/ci4-boilerplate-initializer
+
+git remote add origin https://github.com/TU-USUARIO/ci4-boilerplate-initializer.git
+git branch -M main
+git push -u origin main
+
+
+PASO 2: Conectar y subir (Opción SSH - si tienes SSH configurado)
+──────────────────────────────────────────────────────────────────
+cd /var/www/html/ci4-boilerplate-initializer
+
+git remote add origin git@github.com:TU-USUARIO/ci4-boilerplate-initializer.git
+git branch -M main
+git push -u origin main
+
+
+PASO 3: Verificar
+──────────────────
+Visita: https://github.com/TU-USUARIO/ci4-boilerplate-initializer
+
+
+═══════════════════════════════════════════════════════════════════
+
+OPCIONAL: Personalizar antes de subir
+──────────────────────────────────────
+nano README.md
+# Cambia "tu-usuario" y "tu-email@ejemplo.com" por tus datos
+
+git add README.md
+git commit -m "Update personal information"
+git push
+
+
+OPCIONAL: Crear primera release
+────────────────────────────────
+git tag -a v1.0.0 -m "Release v1.0.0"
+git push origin v1.0.0
+
+Luego en GitHub:
+- Ve a "Releases" > "Create a new release"
+- Selecciona v1.0.0
+- Publica
+
+
+OPCIONAL: Agregar topics en GitHub
+───────────────────────────────────
+En tu repositorio de GitHub:
+1. Click en el icono de engranaje junto a About
+2. Agrega topics: codeigniter4, php, boilerplate, adminlte, automation
+
+
+═══════════════════════════════════════════════════════════════════
+
+📝 NOTA: Reemplaza "TU-USUARIO" con tu nombre de usuario de GitHub
+
+🔐 AUTENTICACIÓN:
+   - Si usas HTTPS, GitHub te pedirá usuario y personal access token
+   - Si usas SSH, asegúrate de tener tu clave SSH configurada
+
+📚 AYUDA COMPLETA: Lee SUBIR-A-GITHUB.md para más detalles
+
