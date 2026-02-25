@@ -1,0 +1,42 @@
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+*.backup
+
+# Proyectos generados por el inicializador
+# (No queremos incluir los proyectos creados, solo el inicializador)
+*/
+!docs/
+!examples/
+
+# Excepto estos directorios si los creamos
+!.github/
+
+# Archivos de configuración personalizados del usuario
+*.local.conf
+my-*.conf
+test-*.conf
+
+# Node modules (por si agregamos herramientas)
+node_modules/
+
+# Composer (por si agregamos dependencias)
+vendor/
+
+# Variables de entorno
+.env
+.env.*
