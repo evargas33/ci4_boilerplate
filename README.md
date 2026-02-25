@@ -29,7 +29,7 @@ Herramienta que automatiza completamente la creación de proyectos CodeIgniter 4
 ### 1. Clonar el Repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/ci4-boilerplate-initializer.git
+git clone https://github.com/evargas33/ci4-boilerplate-initializer.git
 cd ci4-boilerplate-initializer
 ```
 
